@@ -1,0 +1,9 @@
+# 개인 설정·기록 (공개하지 않음)
+settings.json
+svc_backup.json
+오류기록.txt
+# 내려받은 부품 (README의 pip 명령으로 다시 받음)
+_vendor/
+__pycache__/
+.pytest_cache/
+.superpowers/
